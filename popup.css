@@ -1,0 +1,35 @@
+body {
+  width: 360px;
+  margin: 0;
+  padding: 14px 16px 16px;
+  font: 13px/1.5 system-ui, -apple-system, "Segoe UI", sans-serif;
+  color: #1c1c1e;
+  background: #fff;
+}
+header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 10px; }
+h1 { font-size: 15px; margin: 0; }
+h2 { font-size: 12px; text-transform: uppercase; letter-spacing: .04em; color: #6b6b70; margin: 14px 0 4px; }
+#settings { text-decoration: none; font-size: 17px; color: #6b6b70; }
+button {
+  width: 100%; padding: 9px; border: 0; border-radius: 8px; cursor: pointer;
+  font: inherit; font-weight: 600; color: #fff;
+  background: linear-gradient(90deg, #dd2a7b, #8134af);
+}
+button:disabled { opacity: .55; cursor: default; }
+button.secondary { background: #efeff4; color: #1c1c1e; margin-top: 10px; font-weight: 500; }
+p { margin: 0; }
+#status { margin-top: 8px; min-height: 1em; }
+.muted { color: #6b6b70; }
+.small { font-size: 11px; margin-top: 10px; }
+.error { color: #c0182f; }
+.pill {
+  text-transform: none; letter-spacing: 0; font-weight: 600;
+  background: #efeff4; color: #3a3a3c; border-radius: 999px; padding: 1px 8px; margin-left: 4px;
+}
+.pill:empty { display: none; }
+@media (prefers-color-scheme: dark) {
+  body { background: #1c1c1e; color: #f2f2f7; }
+  h2, .muted, #settings { color: #a1a1a6; }
+  .pill, button.secondary { background: #2c2c2e; color: #f2f2f7; }
+  .error { color: #ff6b81; }
+}

@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <style>
+    body { font: 13px/1.5 system-ui, sans-serif; padding: 12px; max-width: 480px; }
+    label { display: block; margin: 12px 0 4px; font-weight: 600; }
+    input { width: 100%; box-sizing: border-box; padding: 6px 8px; font: inherit; }
+    .hint { color: #6b6b70; font-size: 12px; margin: 3px 0 0; }
+    button { margin-top: 16px; padding: 7px 18px; font: inherit; cursor: pointer; }
+    #saved { margin-left: 10px; color: #1a7f37; }
+  </style>
+</head>
+<body>
+  <label for="apiKey">Claude API key</label>
+  <input id="apiKey" type="password" placeholder="sk-ant-..." autocomplete="off">
+  <p class="hint">Get one at console.anthropic.com. It is stored only in this browser and sent only to api.anthropic.com.</p>
+
+  <label for="model">Model</label>
+  <input id="model" type="text">
+  <p class="hint">Use claude-haiku-5-5 for cheaper, faster summaries.</p>
+
+  <label for="frameCount">Frames to sample from the video</label>
+  <input id="frameCount" type="number" min="1" max="20">
+  <p class="hint">More frames = better understanding, but more cost.</p>
+
+  <label for="maxComments">Max comments to read</label>
+  <input id="maxComments" type="number" min="0" max="300">
+
+  <button id="save">Save</button><span id="saved"></span>
+  <script src="options.js"></script>
+</body>
+</html>

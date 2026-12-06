@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <header>
+    <h1>Insta Video Summarizer</h1>
+    <a id="settings" href="#" title="Settings">⚙</a>
+  </header>
+
+  <button id="go">Summarize this video</button>
+  <p id="status" class="muted"></p>
+
+  <section id="result" hidden>
+    <h2>What the video is about</h2>
+    <p id="summary"></p>
+    <h2>What commenters think <span id="sentiment" class="pill"></span></h2>
+    <p id="consensus"></p>
+    <p id="meta" class="muted small"></p>
+    <button id="copy" class="secondary">Copy</button>
+  </section>
+
+  <script src="popup.js"></script>
+</body>
+</html>
