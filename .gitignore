@@ -1,0 +1,14 @@
+# Build output
+web-ext-artifacts/
+*.zip
+*.xpi
+
+# Never commit secrets
+.env
+*.key
+
+# OS / editor clutter
+.DS_Store
+Thumbs.db
+.vscode/
+node_modules/
